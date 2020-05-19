@@ -1,4 +1,4 @@
-### Technical Problems today:
+### Technical Problems today
 Based on old code -- want latest Rocket.chat features
 Not currently intuitive
 Known bugs need to be fixed
@@ -6,13 +6,13 @@ No Android
 Not running on JRI account
 Support based too much on one person and knowledge in his head
 
-### Non-technical problems:
+### Non-technical problems
 No one engaging users
 Develop a plan on how to engage people
 Survey?
 Learn reasons people do and do not use it
 
-### The Work:
+### The Work
 This doc describes the work that I think is needed this summer.
 
 * Deploy chat server into an Amazon Web Services account owned by JRI -- it is currently owned by me.
@@ -45,10 +45,10 @@ Week 3-4 is Forking the RN version and changing branding to TCTSY.chat
 Week 5-6 is getting to the app stores and testing and identifying issues.
 Week 7-8 is deploying and supporting users and fixing critical problems.
 
-### Meetings:
+### Meetings
 We should also have weekly meetings with the three of us over WebEx or Google Meet to track progress.
 
-### Questions:
+### Questions
 Is it best to upgrade the current server and then snapshot it and then export to the new environment?
 Is the size of the EC2 to blame for some of the hangs?
 Do we waant to add some monitoring with automatic restart?
