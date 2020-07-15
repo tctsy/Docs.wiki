@@ -30,3 +30,20 @@
 -no menu of available channels
 
 -the wrong features are highlighted in general
+
+### Dave's ideas
+
+-a "welcome" screen that can be updated by an admin with a new "message or encouragement of the week"
+
+
+-an obvious way to get an immediate check-in/troubleshoot with someone live (like, can we have a channel set aside for live peer-to-peer checkins?)
+
+
+-the video conference option seems key
+
+
+-the blog option - tell your specific story
+
+-increasing the power of the bio page - who are you and what do you really care about?
+
+-maybe some tweaks to the visuals (Flo's update already looks better)
