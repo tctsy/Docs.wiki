@@ -31,6 +31,11 @@
 
 -the wrong features are highlighted in general
 
+### Flo's takeaways from the survey data
+- UI/UX is neither usable nor fun -- need to try address.
+- Users not grasping the value of it. 
+-- Why do we need this? And not clearly better/different from other chat platforms.
+
 ### Dave's ideas
 
 -a "welcome" screen that can be updated by an admin with a new "message or encouragement of the week"
