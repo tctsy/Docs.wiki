@@ -9,6 +9,9 @@
 We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-issues)and did a survey that confirmed that our users are not appreciating the value, have usability issues, and do not find the UI enjoyable. We won't necessarily be able to address this in one go but perhaps we can head in the right direction.
 
 ### Minimum Better Version (MBV) or next gen
-1. Fix some glaring UI/UX problems -- constrained by resources.
+1. Fix some glaring UI/UX problems
+-Use latest Rocket.chat app based react native and this will get us an Android version.
 2. Enable some bio information in the profile. a. Interests and more during registration.
-3. Show N most recently active public rooms.
+3. Show N most recently active public rooms. Send daily activity summary email to bring people back.
+4. What else is achievable?
+
