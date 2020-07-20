@@ -34,7 +34,7 @@
 ### Flo's takeaways from the survey data
 - UI/UX is neither usable nor fun -- need to try address.
 - Users not grasping the value of it. 
--- Why do we need this? And not clearly better/different from other chat platforms.
+-Why do we need this? And not clearly better/different from other chat platforms. Users not seeing enough other users because so few users are engaged. 
 
 ### Dave's ideas
 
