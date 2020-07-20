@@ -10,5 +10,5 @@ We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-iss
 
 ### Minimum Better Version (MBV) or next gen
 1. Fix some glaring UI/UX problems -- constrained by resources.
-2. Enable some bio information in the profile.
+2. Enable some bio information in the profile. a. Interests and more during registration.
 3. Show N most recently active public rooms.
