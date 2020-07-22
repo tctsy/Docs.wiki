@@ -31,4 +31,6 @@ We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-iss
 4. Make some modifications as per the above plan and re-test.
 5. Go live with TCTSY2
 
+Question: can we use the Rocket.chat branded client for steps 3 and 4 so that they can occur in parallel with #2?
+
 
