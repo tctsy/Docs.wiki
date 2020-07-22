@@ -1,3 +1,5 @@
+## First glance
+
 ### Notes from ideas-for-improvement
 
 -pinning ability for private conversations (and groups?)
@@ -31,21 +33,22 @@
 
 -the wrong features are highlighted in general
 
-### Flo's takeaways from the survey data
-- UI/UX is neither usable nor fun -- need to try address.
-- Users not grasping the value of it. 
+## Update mid-summer: with survey data
+
+### Main takeaways from the survey data
+-UI/UX is neither usable nor fun -- need to try address.
+
+-Users not grasping the value of it. 
+
 -Why do we need this? And not clearly better/different from other chat platforms. Users not seeing enough other users because so few users are engaged. 
 
 ### Dave's ideas
 
 -a "welcome" screen that can be updated by an admin with a new "message or encouragement of the week"
 
-
 -an obvious way to get an immediate check-in/troubleshoot with someone live (like, can we have a channel set aside for live peer-to-peer checkins?)
 
-
 -the video conference option seems key
-
 
 -the blog option - tell your specific story
 
