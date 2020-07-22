@@ -9,9 +9,26 @@
 We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-issues)and did a survey that confirmed that our users are not appreciating the value, have usability issues, and do not find the UI enjoyable. We won't necessarily be able to address this in one go but perhaps we can head in the right direction.
 
 ### Minimum Better Version (MBV) or next gen
-1. Fix some glaring UI/UX problems
--Use latest Rocket.chat app based react native and this will get us an Android version.
+1. Fix some glaring UI/UX problems and get an Android version.
 2. Enable some bio information in the profile. a. Interests and more during registration.
 3. Show N most recently active public rooms. Send daily activity summary email to bring people back.
 4. What else is achievable?
+
+### What is the work involved technical to do this?
+1. Update tctsy.chat with the latest server code
+* Create a larger EC2 instance for production use
+* Go through the setup yet again
+* Create a docker image associated with our fork (still figuring out how to do this step)
+* Push that image to Dockerhub
+* Pull it to the production server
+2. Update App Stores with branded Rocket.chat react native app
+* Fork the repo
+* Brand it TCTSY.Chat including pointing it to the tctsy.chat server.
+* Test it
+* Update the apple app store with the new version (beta test)
+* Add it to the Android app store (beta test)
+3. Test with a small group
+4. Make some modifications as per the above plan and re-test.
+5. Go live with TCTSY2
+
 
