@@ -11,7 +11,10 @@ We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-iss
 ### Minimum Better Version (MBV) or next gen
 1. Fix some glaring UI/UX problems and get an Android version.
 2. Enable some bio information in the profile. a. Interests and more during registration.
-3. Show N most recently active public rooms. Send daily activity summary email to bring people back.
+3. Create and Show activity
+- Show N most recently active public rooms. 
+- Send daily activity summary email to bring people back.
+- Town Hall (August 31st) Meeting -- topic: "going online". Can we somehow use this event to drive people to all be online at the same time? Can we host the event using large group calls?
 4. What else is achievable?
 
 ### What is the work involved technical to do this?
