@@ -36,4 +36,13 @@ We analyzed [Technical Issues ](https://github.com/tctsy/Docs/wiki/Technical-iss
 
 Question: can we use the Rocket.chat branded client for steps 3 and 4 so that they can occur in parallel with #2?
 
+## Town Hall Meeting August 31
+* Introduce video chat feature to the community by hosting town hall through TCTSY app
+* Explain that any side conversations can be created through new channels - like "break-out rooms"
+* Flo and Pete/Dad take notes during general convo and create relevant channels simultaneously
+
+### To do this we need:
+* Apply updates to TCTSY app (web version)
+* Test out video chat capabilities/customize (?) 
+ --can each channel host its own video call? multiple at once?
 
