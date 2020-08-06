@@ -15,3 +15,4 @@
 4. move data from tctsy to julianstest
 5. prep for town hall
 
+August 20th - check in about whether it will be possible to host town hall on julianrocks
