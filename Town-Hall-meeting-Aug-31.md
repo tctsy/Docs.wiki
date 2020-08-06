@@ -7,3 +7,11 @@
 * Apply updates to TCTSY app (web version)
 * Test out video chat capabilities/customize (?) 
  --can each channel host its own video call? multiple at once?
+
+### Game Plan
+1. mac built docker image
+2. get julianrocks running again✅
+3. change branding of julianrocks to tctsy
+4. move data from tctsy to julianstest
+5. prep for town hall
+
