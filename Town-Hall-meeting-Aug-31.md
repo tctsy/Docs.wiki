@@ -13,6 +13,6 @@
 2. get julianrocks running again✅
 3. change branding of julianrocks to tctsy
 4. move data from tctsy to julianstest
-5. prep for town hall
+5. [prep for town hall](https://github.com/tctsy/Docs/wiki/Prep-for-Town-Hall)
 
 August 20th - check in about whether it will be possible to host town hall on julianrocks
