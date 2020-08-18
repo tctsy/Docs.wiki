@@ -2,3 +2,5 @@
 * Video messages fail to upload if longer than 5 seconds
 * Backups are working
 * Plenty of storage for video messages and stuff
+* Threads are too confusing so we will disable
+* Video on how to use discussions.
