@@ -5,3 +5,4 @@
 * Threads are too confusing so we will disable
 * Video on how to use discussions.
 * How do we want them to update their profile?
+* Email notifs for offline users?
