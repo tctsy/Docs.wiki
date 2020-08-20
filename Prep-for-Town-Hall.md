@@ -8,3 +8,4 @@
 * Email notifs for offline users?
 * Get Jitsi working on Chrome and Safari
 * Practice run on Julian's test - 10 people maybe?
+* Make room called Town Hall
