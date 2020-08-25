@@ -2,10 +2,12 @@ starting
 
 1. Install AWS CLI ( "brew install awscli" ) and then configure it to use your AWS access credentials [here](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html).
 2. Create cluster using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html).
+
 `eksctl create cluster \
 --name tctsy-chat \
 --version 1.17 \
 --without-nodegroup`
+
 3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
 5. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws).
