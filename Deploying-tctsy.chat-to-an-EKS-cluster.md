@@ -13,5 +13,6 @@ starting
 5. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws).
 6. Create secret and associate with certs via `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
 7. Now provision cluster with the right version of rocket.chat via `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
+8. Create s3 bucket that can be reached from the cluster via `aws s3api create-bucket --bucket tctsy-dumps --region us-east-2 --create-bucket-configuration LocationConstraint=us-east-2`
 
 Show values.yaml used here.
