@@ -4,3 +4,5 @@ starting
 2. Create cluster using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html).
 3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
+5. Create a certificate -- mine done through [this link] (https://docs.rocket.chat/installation/paas-deployments/aws).
+6. 
