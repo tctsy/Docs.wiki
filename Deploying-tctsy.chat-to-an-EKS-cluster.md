@@ -19,4 +19,7 @@ starting
 
 4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
 5. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws).
-6. 
+6. `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
+7. helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s
+
+Show values.yaml used here.
