@@ -2,5 +2,5 @@ starting
 
 1. Install AWS CLI ( "brew install awscli" ) and then configure it to use your AWS access credentials [here](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html).
 2. Create cluster using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html).
-3. Create node using eksctl
+3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
