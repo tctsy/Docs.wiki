@@ -7,14 +7,14 @@ starting
 
 3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 
-`eksctl create nodegroup \
---cluster tctsy-chat \
---version auto \
---name standard-nodes \
---node-type t3.small \
---node-ami auto \
---nodes 3 \
---nodes-min 1 \
+`eksctl create nodegroup 
+--cluster tctsy-chat 
+--version auto 
+--name standard-nodes 
+--node-type t3.small 
+--node-ami auto 
+--nodes 3 
+--nodes-min 1 
 --nodes-max 4`
 
 4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
