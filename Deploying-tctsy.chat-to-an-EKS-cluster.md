@@ -7,11 +7,10 @@ starting
 
 3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 
-`eksctl create nodegroup 
-
---cluster tctsy-chat 
---version auto 
---name standard-nodes 
+`eksctl create nodegroup
+--cluster tctsy-chat
+--version auto
+--name standard-nodes
 --node-type t3.small 
 --node-ami auto 
 --nodes 3 
