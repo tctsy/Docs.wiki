@@ -5,7 +5,7 @@ starting
 
 `eksctl create cluster --name tctsy-chat --version 1.17 --without-nodegroup`
 
-3. Create node using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
+3. Create node group using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html).
 
 `eksctl create nodegroup --cluster tctsy-chat --version auto --name standard-nodes --node-type t3.small --node-ami auto --nodes 3 --nodes-min 1 --nodes-max 4`
 
