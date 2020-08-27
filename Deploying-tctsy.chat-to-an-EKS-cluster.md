@@ -9,7 +9,7 @@ starting
 
 `eksctl create nodegroup --cluster tctsy-chat --version auto --name standard-nodes --node-type t3.small --node-ami auto --nodes 3 --nodes-min 1 --nodes-max 4`
 
-4. Give other users permissions to control the cluster via [these instructions](https://docs.xebialabs.com/v.9.7/deploy/how-to/create-an-aws-rbac-user/#apply-the-user-to-the-config-file).
+4. Give other users permissions to control the cluster via [these instructions](https://docs.aws.amazon.com/eks/latest/userguide/add-user-role.html).
 5. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws).
 6. Create secret and associate with certs via `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
 7. Now provision cluster with the right version of rocket.chat via `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
