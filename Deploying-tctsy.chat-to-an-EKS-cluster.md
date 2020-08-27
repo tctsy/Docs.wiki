@@ -11,5 +11,6 @@ starting
 6. Create secret and associate with certs via `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
 7. Now provision cluster with the right version of rocket.chat via `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
 8. Create s3 bucket that can be reached from the cluster via `aws s3api create-bucket --bucket tctsy-dumps --region us-east-2 --create-bucket-configuration LocationConstraint=us-east-2`
+- Find the role of the eks cluster in IAM/Roles and attach AmazonS3FullAccess policy to it as per https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html.
 
-Show values.yaml used here.
+Show values.yaml used here:
