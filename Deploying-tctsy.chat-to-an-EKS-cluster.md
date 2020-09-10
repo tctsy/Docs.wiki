@@ -17,4 +17,8 @@ starting
 Do we need to deploy this?
 https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
-Show values.yaml used here:
+`helm repo add stable https://kubernetes-charts.storage.googleapis.com`
+`helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
+`helm repo add traefik https://containous.github.io/traefik-helm-chart`
+`helm install traefik traefik/traefik -f traefik_install.yaml --wait --timeout 600s`
+`helm apply -f traefik_ingress'
