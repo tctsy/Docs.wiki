@@ -18,7 +18,18 @@ Do we need to deploy this?
 https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 `helm repo add stable https://kubernetes-charts.storage.googleapis.com`
+
 `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
+
 `helm repo add traefik https://containous.github.io/traefik-helm-chart`
+
 `helm install traefik traefik/traefik -f traefik_install.yaml --wait --timeout 600s`
+
 `helm apply -f traefik_ingress'
+
+# manage backups
+`kubectl create job --from=cronjob/<name of cronjob> <name of job>`
+
+`kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job`
+
+`kubectl create job --from=cronjob/mongodb-backup my-test-backup-job`
