@@ -7,11 +7,13 @@ starting
 `eksctl create nodegroup --cluster tctsy-chat --version auto --name standard-nodes --node-type t3.small --node-ami auto --nodes 3 --nodes-min 1 --nodes-max 4`
 4. Give other users permissions to control the cluster via [these instructions](https://docs.aws.amazon.com/eks/latest/userguide/add-user-role.html).
 - `aws eks --region region-code update-kubeconfig --name cluster_name` can we used to set kubeconfig for the cluster for the new user that is added.
-5. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws).
-6. Create secret and associate with certs via `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
-7. Now provision cluster with the right version of rocket.chat via `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
+5. Register your domain name (for testing we used "flostest.online") using AWS Route 53 -- this will automatically create a "hosted zone" in Route 53.
+6. Create a certificate -- mine done through [this link](https://docs.rocket.chat/installation/paas-deployments/aws). For dev, you can also just use open ssl with `openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -out fullchain.pem`.
+7. Create a secret and associate with certs via `kubectl create secret tls rc-tls --cert=fullchain.pem --key=privkey.pem`
+8. Update this values.yaml file to use your host name and secret name and any passwords you want.
+9. Now provision cluster with the right version of rocket.chat via `helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
 - subsequently, `helm upgrade tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values --recreate-pods`
-8. Create s3 bucket that can be reached from the cluster via `aws s3api create-bucket --bucket tctsy-dumps --region us-east-2 --create-bucket-configuration LocationConstraint=us-east-2`
+10. Create s3 bucket that can be reached from the cluster via `aws s3api create-bucket --bucket tctsy-dumps --region us-east-2 --create-bucket-configuration LocationConstraint=us-east-2`
 - Find the role of the eks cluster in IAM/Roles and attach AmazonS3FullAccess policy to it as per https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html.
 
 Do we need to deploy this?
