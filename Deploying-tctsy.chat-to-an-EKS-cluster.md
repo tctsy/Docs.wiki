@@ -25,7 +25,9 @@ https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 `helm install traefik stable/traefik -f traefik_install.yaml --wait --timeout 600s`
 
-`helm apply -f traefik_ingress'
+`helm apply -f traefik_ingress`
+
+Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer Ingress", which should be a long domain name. This value will need to be used to create a record in the "hosted zone" of your DNS name. The simple record created in Route 53 will point to Network Load Balancer (NLB) created when traefik was installed above.
 
 # manage backups
 `kubectl create job --from=cronjob/<name of cronjob> <name of job>`
