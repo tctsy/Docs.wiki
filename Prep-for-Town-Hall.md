@@ -8,3 +8,4 @@
 * look at user accounts and see if the nickname swap is widespread.
 * Forgot my password link testing
 * New user signup flow
+* get dave's email working
