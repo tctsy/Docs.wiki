@@ -7,3 +7,4 @@
 * How do people know to come back to the big group? 
 * look at user accounts and see if the nickname swap is widespread.
 * Forgot my password link testing
+* New user signup flow
