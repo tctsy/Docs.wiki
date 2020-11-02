@@ -35,3 +35,14 @@ Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer
 `kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job`
 
 `kubectl create job --from=cronjob/mongodb-backup my-test-backup-job`
+
+# creating your own docker image
+```
+meteor build --server-only --directory /tmp/rc-build
+cp .docker/Dockerfile /tmp/rc-build
+cd /tmp/rc-build
+docker build --tag tctsychat:7.1 . --no-cache
+docker tag tctsychat:7.1 tctsy/tctsy.chat:latest
+docker login
+docker push tctsy/tctsy.chat:latest
+```
