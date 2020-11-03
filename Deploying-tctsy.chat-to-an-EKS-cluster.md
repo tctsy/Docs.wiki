@@ -30,15 +30,15 @@ https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer Ingress", which should be a long domain name. This value will need to be used to create a record in the "hosted zone" of your DNS name. The simple record created in Route 53 will point to Network Load Balancer (NLB) created when traefik was installed above.
 
 # manage backups
-`kubectl create job --from=cronjob/<name of cronjob> <name of job>`
+```
+kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job
 
-`kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job`
-
-`kubectl create job --from=cronjob/mongodb-backup my-test-backup-job`
+kubectl create job --from=cronjob/mongodb-backup my-test-backup-job
 
 kubectl delete cronjob skbn-mongo-backup
 
 kubectl apply -f mongo_backup_all_manifests.yaml
+```
 
 # creating your own docker image
 ```
