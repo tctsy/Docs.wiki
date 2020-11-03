@@ -36,6 +36,10 @@ Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer
 
 `kubectl create job --from=cronjob/mongodb-backup my-test-backup-job`
 
+kubectl delete cronjob skbn-mongo-backup
+
+kubectl apply -f mongo_backup_all_manifests.yaml
+
 # creating your own docker image
 ```
 meteor build --server-only --directory /tmp/rc-build
