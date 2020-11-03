@@ -1,4 +1,4 @@
-starting
+## Starting
 
 1. Install AWS CLI ( "brew install awscli" ) and then configure it to use your AWS access credentials [here](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html).
 2. Create cluster using eksctl [here](https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html).
@@ -16,7 +16,7 @@ starting
 10. Create s3 bucket that can be reached from the cluster via `aws s3api create-bucket --bucket tctsy-dumps --region us-east-2 --create-bucket-configuration LocationConstraint=us-east-2`
 - Find the role of the eks cluster in IAM/Roles and attach AmazonS3FullAccess policy to it as per https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html.
 
-Do we need to deploy this?
+## Do we need to deploy this?
 https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 `helm repo add stable https://kubernetes-charts.storage.googleapis.com`
@@ -29,26 +29,24 @@ https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer Ingress", which should be a long domain name. This value will need to be used to create a record in the "hosted zone" of your DNS name. The simple record created in Route 53 will point to Network Load Balancer (NLB) created when traefik was installed above.
 
-# Setup pod/container that will house the mapping to persistent volume for backup jobs and then schedule them to run nightly
+## Setup pod/container that will house the mapping to persistent volume for backup jobs and then schedule them to run nightly
 ```
 kubectl apply -f mongo_backup_pvc.yaml 
 kubectl apply -f backup_pv_pod.yaml
 kubectl apply -f mongo_backup_all_manifests.yaml
 ```
-
-# if you can't wait, you can run the backup jobs manually as follows
+## if you can't wait, you can run the backup jobs manually as follows
 ```
 kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job
 kubectl create job --from=cronjob/mongodb-backup my-test-backup-job
 ```
 
-# to restore you will need to do the following
+## to restore you will need to do the following
 ```
 kubectl apply -f skbn_mongo_restore_job.yaml
 kubectl apply -f mongo_restore_job
 ```
-
-# creating your own docker image and pushing it to dockerhub (need dockerhub login credentials)
+## creating your own docker image and pushing it to dockerhub (need dockerhub login credentials)
 ```
 meteor build --server-only --directory /tmp/rc-build
 cp .docker/Dockerfile /tmp/rc-build
@@ -58,8 +56,7 @@ docker tag tctsychat:7.1 tctsy/tctsy.chat:latest
 docker login
 docker push tctsy/tctsy.chat:latest
 ```
-
-# now load this newly updated docker image on to the server -- validate the repository and image in value.yaml beforehand
+## now load this newly updated docker image on to the server -- validate the repository and image in value.yaml beforehand
 ```
 helm update tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
 ```
