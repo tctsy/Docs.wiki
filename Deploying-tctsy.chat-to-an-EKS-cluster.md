@@ -29,18 +29,26 @@ https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer Ingress", which should be a long domain name. This value will need to be used to create a record in the "hosted zone" of your DNS name. The simple record created in Route 53 will point to Network Load Balancer (NLB) created when traefik was installed above.
 
-# manage backups
+# Setup pod/container that will house the mapping to persistent volume for backup jobs and then schedule them to run nightly
 ```
-kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job
-
-kubectl create job --from=cronjob/mongodb-backup my-test-backup-job
-
-kubectl delete cronjob skbn-mongo-backup
-
+kubectl apply -f mongo_backup_pvc.yaml 
+kubectl apply -f backup_pv_pod.yaml
 kubectl apply -f mongo_backup_all_manifests.yaml
 ```
 
-# creating your own docker image
+# if you can't wait, you can run the backup jobs manually as follows
+```
+kubectl create job --from=cronjob/skbn-mongo-backup my-test-transfer-backup-job
+kubectl create job --from=cronjob/mongodb-backup my-test-backup-job
+```
+
+# to restore you will need to do the following
+```
+kubectl apply -f skbn_mongo_restore_job.yaml
+kubectl apply -f mongo_restore_job
+```
+
+# creating your own docker image and pushing it to dockerhub (need dockerhub login credentials)
 ```
 meteor build --server-only --directory /tmp/rc-build
 cp .docker/Dockerfile /tmp/rc-build
@@ -49,4 +57,9 @@ docker build --tag tctsychat:7.1 . --no-cache
 docker tag tctsychat:7.1 tctsy/tctsy.chat:latest
 docker login
 docker push tctsy/tctsy.chat:latest
+```
+
+# now load this newly updated docker image on to the server -- validate the repository and image in value.yaml beforehand
+```
+helm update tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
 ```
