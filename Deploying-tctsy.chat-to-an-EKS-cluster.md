@@ -56,6 +56,17 @@ docker tag tctsychat:7.1 tctsy/tctsy.chat:latest
 docker login
 docker push tctsy/tctsy.chat:latest
 ```
+## Note: at this point, docker images are created and posted to dockerhub automatically when we create a release in github (via github actions) so the above step can be ignored.
+
+## dev setup to make and test changes
+```
+git clone https://github.com/tctsy/Rocket.Chat.git
+cd Rocket.Chat
+meteor npm install
+meteor npm start
+```
+make changes and then push back up to repo and create a release.
+
 ## now load this newly updated docker image on to the server -- validate the repository and image in value.yaml beforehand
 ```
 helm update tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
