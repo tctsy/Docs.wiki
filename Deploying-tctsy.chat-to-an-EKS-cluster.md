@@ -69,5 +69,5 @@ make changes and then push back up to repo and create a release.
 
 ## now load this newly updated docker image on to the server -- validate the repository and image in value.yaml beforehand
 ```
-helm update tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
+helm upgrade tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
 ```
