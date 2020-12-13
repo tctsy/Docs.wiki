@@ -71,3 +71,8 @@ make changes and then push back up to repo and create a release.
 ```
 helm upgrade tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reuse-values
 ```
+
+## if you need to login to the mongodb console, do the following
+```
+kubectl exec -it <name of mongoPrimary0 pod> /bin/bash
+```
