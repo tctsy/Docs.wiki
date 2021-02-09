@@ -76,3 +76,10 @@ helm upgrade tctsy stable/rocketchat -f values.yaml --wait --timeout 600s --reus
 ```
 kubectl exec -it <name of mongoPrimary0 pod> /bin/bash
 ```
+
+## To renew a cert
+```
+sudo certbot certonly --manual --email bizzbyster@gmail.com -d tctsy.chat
+```
+
+That command will provide the name of a file and the contents of the file that will need to be present at a given location under http://tctsy.chat. In order to put those there, create an S3 bucket by name of "tctsy.chat" and then enable static web pages to be served from that bucket and make it publicly accessible. Now go to your Route 53 A record and make it point to your S3 bucket instead of the NLB load balancer that it does by default.
