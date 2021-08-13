@@ -25,7 +25,7 @@ https://docs.traefik.io/getting-started/install-traefik/#use-the-helm-chart
 
 `helm install traefik stable/traefik -f traefik_install.yaml --wait --timeout 600s`
 
-`helm apply -f traefik_ingress`
+`kubectl apply -f traefik_ingress`
 
 Now run the following, `kubectl describe svc traefik` and copy the "LoadBalancer Ingress", which should be a long domain name. This value will need to be used to create a record in the "hosted zone" of your DNS name. The simple record created in Route 53 will point to Network Load Balancer (NLB) created when traefik was installed above.
 
@@ -82,4 +82,10 @@ kubectl exec -it <name of mongoPrimary0 pod> /bin/bash
 sudo certbot certonly --manual --email bizzbyster@gmail.com -d tctsy.chat
 ```
 
-That command will provide the name of a file and the contents of the file that will need to be present at a given location under http://tctsy.chat. In order to put those there, create an S3 bucket by name of "tctsy.chat" and then enable static web pages to be served from that bucket and make it publicly accessible. Now go to your Route 53 A record and make it point to your S3 bucket instead of the NLB load balancer that it does by default. At this point certbot can continue and will validate that we own the domain and renew the cert. Afterwards, repoint tctsy.chat to the network load balancer.
+That command will provide the name of a file and the contents of the file that will need to be present at a given location under http://tctsy.chat. In order to put those there, create an S3 bucket by name of "tctsy.chat" and then enable static web pages to be served from that bucket and make it publicly accessible. Now go to your Route 53 A record and make it point to your S3 bucket instead of the NLB load balancer that it does by default. At this point certbot can continue and will validate that we own the domain and renew the cert. Afterwards, repoint tctsy.chat to the network load balancer. This will generate the two .pem files that then need to be uploaded to the EKS cluster. Delete the secret and then re-create it using command above with .pem files in local directory and then
+
+```
+helm install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s`
+helm install traefik stable/traefik -f traefik_install.yaml --wait --timeout 600s`
+kubectl apply -f traefik_ingress
+```
