@@ -86,6 +86,6 @@ That command will provide the name of a file and the contents of the file that w
 
 ```
 helm upgrade --install tctsy stable/rocketchat -f values.yaml --wait --timeout 600s
-helm install traefik stable/traefik -f traefik_install.yaml --wait --timeout 600s
+helm upgrade --install traefik stable/traefik -f traefik_install.yaml --wait --timeout 600s
 kubectl apply -f traefik_ingress
 ```
